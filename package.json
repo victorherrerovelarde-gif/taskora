@@ -1,0 +1,9 @@
+{
+  "name": "taskora",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Panel local de solicitudes y operaciones para pequeños negocios",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
